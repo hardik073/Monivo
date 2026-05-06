@@ -1,4 +1,4 @@
-package com.minova.ui.theme
+package com.monivo.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

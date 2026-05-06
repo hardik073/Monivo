@@ -1,4 +1,4 @@
-package com.minova.presentation.screens.home.components
+package com.monivo.presentation.screens.home.components
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement

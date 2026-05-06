@@ -1,4 +1,4 @@
-package com.minova.presentation.screens.settings
+package com.monivo.presentation.screens.settings
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

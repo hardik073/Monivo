@@ -1,13 +1,13 @@
-package com.minova.presentation.navigation
+package com.monivo.presentation.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import com.minova.presentation.screens.home.HomeScreen
-import com.minova.presentation.screens.settings.SettingsScreen
-import com.minova.presentation.screens.statistics.StatisticsScreen
+import com.monivo.presentation.screens.home.HomeScreen
+import com.monivo.presentation.screens.settings.SettingsScreen
+import com.monivo.presentation.screens.statistics.StatisticsScreen
 
 @Composable
 fun NavGraph(

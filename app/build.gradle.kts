@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.minova"
+    namespace = "com.monivo"
     compileSdk = 36
 
     defaultConfig {

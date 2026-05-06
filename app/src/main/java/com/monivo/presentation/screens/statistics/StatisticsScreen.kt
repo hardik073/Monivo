@@ -1,4 +1,4 @@
-package com.minova.presentation.screens.statistics
+package com.monivo.presentation.screens.statistics
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

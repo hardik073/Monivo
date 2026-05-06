@@ -1,4 +1,4 @@
-package com.minova
+package com.monivo
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -14,8 +14,8 @@ import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import com.minova.presentation.navigation.BottomNavItem
-import com.minova.presentation.navigation.NavGraph
+import com.monivo.presentation.navigation.BottomNavItem
+import com.monivo.presentation.navigation.NavGraph
 
 @Composable
 fun MonivoApp() {

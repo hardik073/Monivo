@@ -1,4 +1,4 @@
-package com.minova.presentation.screens.home
+package com.monivo.presentation.screens.home
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -18,10 +18,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.minova.presentation.screens.home.components.CategoryGrid
-import com.minova.presentation.screens.home.components.SectionTitle
-import com.minova.presentation.screens.home.components.SummaryCard
-import com.minova.presentation.screens.home.components.TransactionItem
+import com.monivo.presentation.screens.home.components.CategoryGrid
+import com.monivo.presentation.screens.home.components.SectionTitle
+import com.monivo.presentation.screens.home.components.SummaryCard
+import com.monivo.presentation.screens.home.components.TransactionItem
 
 @Composable
 fun HomeScreen(modifier: Modifier = Modifier) {
@@ -47,7 +47,6 @@ fun HomeScreen(modifier: Modifier = Modifier) {
             TransactionItem(title = "Salary", subtitle = "Company Inc.", amount = 1200.00, modifier = Modifier.fillMaxWidth())
             TransactionItem(title = "Electricity Bill", subtitle = "Monthly bill", amount = -75.0, modifier = Modifier.fillMaxWidth())
         }
-
         Spacer(modifier = Modifier.height(24.dp))
     }
 }

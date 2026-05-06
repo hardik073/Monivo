@@ -1,4 +1,4 @@
-package com.minova.ui.theme
+package com.monivo.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
